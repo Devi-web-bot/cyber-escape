@@ -1,4 +1,4 @@
-# Cyber Escape
+# Cyber Escape [PlayNLearn]
 
 Cyber Escape is an interactive cybersecurity-themed escape game created as a BCA project. The project is designed to make cybersecurity awareness more interesting by allowing users to solve puzzles, identify threats, and complete challenges in a game-like environment.
 
